@@ -1,0 +1,9 @@
+{
+    "name": "mats/forgotpassword",  
+    "description": "Project to manage password reset functionality with PHPMailer",
+    "type": "project",
+    "require": {
+      "phpmailer/phpmailer": "^6.7"
+    }
+  }
+  
